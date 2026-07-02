@@ -1,0 +1,25 @@
+[
+  {
+    "text": "TechSupply Solutions Pvt Ltd\n123 Business Park, Mumbai\nGSTIN: 27AABCT1234F1Z5\n\nTAX INVOICE\nInvoice No: TS-INV-2024-0892\nInvoice Date: 18/03/2024\nDue Date: 18/04/2024\n\nBill To:\nGlobal Retail Inc.\n456 Commerce Street\n\nDescription          Qty    Unit Price    Amount\nOffice Chairs         10      150.00     1500.00\nDesk Lamps            5        45.00      225.00\n\nSubtotal: 1725.00\nGST (18%): 310.50\nTotal: 2035.50\nPayment Terms: Net 30",
+    "entities": [
+      [0, 28, "VENDOR"],
+      [78, 98, "TAX_ID"],
+      [112, 127, "INVOICE_NO"],
+      [142, 152, "INVOICE_DATE"],
+      [163, 173, "DUE_DATE"],
+      [186, 204, "BILL_TO"],
+      [365, 371, "SUBTOTAL"],
+      [384, 390, "TAX"],
+      [398, 404, "TOTAL"]
+    ]
+  },
+  {
+    "text": "Green Grocers\nReceipt # R-5521\nDate: 02/06/2024\n\nApples 2kg        8.50\nMilk 1L           3.20\nBread             2.99\n\nTotal: 14.69\nPaid by: Cash\nThank you for shopping!",
+    "entities": [
+      [0, 13, "VENDOR"],
+      [23, 29, "INVOICE_NO"],
+      [36, 46, "INVOICE_DATE"],
+      [108, 113, "TOTAL"]
+    ]
+  }
+]

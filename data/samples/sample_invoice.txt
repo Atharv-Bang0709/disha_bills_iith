@@ -1,0 +1,40 @@
+ACME Corporation Ltd.
+42 Industrial Avenue, Suite 100
+New York, NY 10001
+Phone: +1 (555) 123-4567
+Email: billing@acmecorp.com
+Tax ID: US-TAX-987654321
+
+INVOICE
+
+Invoice Number: INV-2024-00456
+Purchase Order: PO-77821
+Invoice Date: March 15, 2024
+Due Date: April 14, 2024
+Payment Terms: Net 30
+
+Bill To:
+Horizon Technologies Inc.
+789 Innovation Drive
+San Francisco, CA 94105
+
+Ship To:
+Horizon Technologies Inc.
+789 Innovation Drive
+San Francisco, CA 94105
+
+Description                    Qty    Unit Price      Amount
+Cloud Hosting - Premium         1      499.00       499.00
+API Access License              3       99.00       297.00
+Technical Support (hrs)        10       75.00       750.00
+
+Subtotal:                                            1546.00
+Discount:                                             -50.00
+Tax (8.5%):                                          127.16
+Shipping:                                              25.00
+Grand Total:                                         1648.16
+
+Currency: USD
+Payment Method: Bank Transfer
+
+Notes: Please include invoice number with payment.

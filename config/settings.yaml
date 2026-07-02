@@ -1,0 +1,33 @@
+ocr:
+  tesseract_cmd: null  # auto-detect; set path on Windows if needed
+  languages: "eng"
+  dpi: 300
+  preprocess: true
+
+extraction:
+  min_confidence_threshold: 0.45
+  currency_symbols: ["$", "€", "£", "₹", "¥", "USD", "EUR", "GBP", "INR"]
+  date_formats:
+    - "%d/%m/%Y"
+    - "%m/%d/%Y"
+    - "%Y-%m-%d"
+    - "%d-%m-%Y"
+    - "%d %b %Y"
+    - "%b %d, %Y"
+
+validation:
+  amount_tolerance: 0.02
+  require_vendor: true
+  require_total: true
+  require_date: false
+
+training:
+  model_dir: "models"
+  default_model_name: "bill_ner"
+  n_iter: 30
+  dropout: 0.35
+
+ui:
+  page_title: "Bill Intelligence System"
+  max_upload_mb: 25
+  supported_formats: ["pdf", "png", "jpg", "jpeg", "tiff", "bmp", "webp"]
